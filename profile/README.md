@@ -1,36 +1,63 @@
+
 # SOLAV Research & Publishing Initiative
 
 **An independent, non-commercial initiative advancing open research and scholarly communication.**
 
-SOLAV is an independent initiative dedicated to supporting the sharing, discussion, and development of knowledge through open and responsible scholarly practices.
+SOLAV is an independent, digitally oriented initiative dedicated to supporting open, responsible, and accessible scholarly communication.
+
+We seek to contribute to an environment where research and knowledge can be shared, examined, discussed, and developed through openness, intellectual independence, and scientific integrity.
 
 ## Our Vision
 
-We envision a world where knowledge can be explored, shared, and developed freely, and where the pursuit of research is guided by curiosity, intellectual independence, and scientific integrity.
+A world in which knowledge can be created, shared, examined, and developed openly, and in which meaningful intellectual contributions are valued for their substance and merit.
 
-## Our Areas of Work
+## Our Mission
 
-- **Open Research:** Supporting the dissemination and accessibility of research and scholarly ideas.
-- **Scholarly Publishing:** Developing responsible, transparent, and accessible publishing practices.
-- **Research Resources:** Encouraging the sharing of research materials, data, tools, and knowledge.
-- **Academic Collaboration:** Connecting people and ideas across disciplines, backgrounds, and geographical boundaries.
+To advance open research and scholarly communication by developing independent, accessible, inclusive, and scientifically responsible spaces for the exchange and advancement of knowledge.
 
-## Our Principles
+## Foundational Charter
 
-- Intellectual independence
-- Openness and accessibility
-- Scientific integrity and rigor
-- Transparency and accountability
-- Collaboration and mutual respect
-- Respect for authors' and readers' rights
+Our foundational principles and long-term direction are outlined in the SOLAV Founding Charter.
 
-## Our Approach
+**[Read SOLAV-001 — Founding Charter](https://github.com/solav-research/governance/blob/main/foundational/SOLAV-001-FOUNDING-CHARTER.md)**
 
-SOLAV is being developed as an evolving, digital-first initiative. We believe that scholarly communication should be built on openness, responsible practices, and shared knowledge.
+<sub>Version 0.1 · Public Review Draft · Not yet formally adopted</sub>
 
-## Our Digital Workspace
+## Public Review & Participation
 
-This GitHub organization serves as the public workspace for SOLAV's documentation, policies, and open digital projects.
+We welcome constructive feedback and thoughtful contributions to the development of SOLAV.
+
+Researchers, independent scholars, academics, and interested members of the public are invited to review our Founding Charter and share their observations.
+
+**[Participate in the Public Review](https://github.com/solav-research/governance/issues/1)**
+
+## Governance & Documentation
+
+Our foundational documents, governance framework, and developing policies are maintained publicly.
+
+**[Explore the Governance Repository](https://github.com/solav-research/governance)**
+
+**[View the Document Register](https://github.com/solav-research/governance/blob/main/DOCUMENT-REGISTER.md)**
+
+## Our Guiding Principles
+
+- Intellectual Independence
+- Openness and Accessibility
+- Inclusion and Equal Opportunity
+- Scientific Integrity
+- Fairness and Impartiality
+- Transparency and Accountability
+- Diversity and Pluralism
+- Collaboration and Mutual Respect
+- Sustainability and Adaptability
+
+## Current Development
+
+SOLAV is currently in its initial establishment and documentation phase.
+
+We are developing its foundational framework, public policies, and digital infrastructure through an open and transparent process.
+
+This initiative is intended to evolve continuously while preserving its foundational principles.
 
 ---
 
