@@ -23,6 +23,12 @@ Our foundational principles and long-term direction are outlined in the SOLAV Fo
 
 <sub>Version 0.1 · Public Review Draft · Not yet formally adopted</sub>
 
+## Founder and Origins
+
+Learn more about SOLAV's founding, its origins, and the role of its Founder.
+
+[Read Founder and Origins](./FOUNDER-AND-ORIGINS.md)
+
 ## Public Review & Participation
 
 We welcome constructive feedback and thoughtful contributions to the development of SOLAV.
