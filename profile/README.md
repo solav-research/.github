@@ -21,7 +21,7 @@ Our foundational principles and long-term direction are outlined in the SOLAV Fo
 
 **[Read SOLAV-001 — Founding Charter](https://github.com/solav-research/governance/blob/main/foundational/SOLAV-001-FOUNDING-CHARTER.md)**
 
-<sub>Version 0.1 · Public Review Draft · Not yet formally adopted</sub>
+<sub>Version 1.0 · APPROVED / ADOPTED · Effective 11 December 2026</sub>
 
 ## Founder and Origins
 
@@ -29,13 +29,9 @@ Learn more about SOLAV's founding, its origins, and the role of its Founder.
 
 [Read Founder and Origins](./FOUNDER-AND-ORIGINS.md)
 
-## Public Review & Participation
+## Participation
 
-We welcome constructive feedback and thoughtful contributions to the development of SOLAV.
-
-Researchers, independent scholars, academics, and interested members of the public are invited to review our Founding Charter and share their observations.
-
-**[Participate in the Public Review](https://github.com/solav-research/governance/issues/1)**
+SOLAV welcomes constructive scholarly engagement, collaboration, and thoughtful contributions through the channels established for its activities. Public consultations are announced when they are formally opened; no public review of the Founding Charter is currently open.
 
 ## Governance & Documentation
 
@@ -59,11 +55,13 @@ Our foundational documents, governance framework, and developing policies are ma
 
 ## Current Development
 
-SOLAV is currently in its initial establishment and documentation phase.
+SOLAV remains in its initial establishment and documentation phase.
 
-We are developing its foundational framework, public policies, and digital infrastructure through an open and transparent process.
+The Founding Charter (SOLAV-001), Version 1.0, was adopted and became effective on 11 December 2026 following public review and founding-team consultation.
 
-This initiative is intended to evolve continuously while preserving its foundational principles.
+The Governance Framework (SOLAV-002), Version 1.0, has completed substantive review and received section-level approval. Its formal initial adoption remains pending completion and documentation of the written affirmative assent required by Section 15.6(E).
+
+Supporting policies, procedures, and digital infrastructure will continue to develop in proportion to the initiative's actual needs and verified operational capacity.
 
 ---
 
