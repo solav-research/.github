@@ -29,6 +29,18 @@ Learn more about SOLAV's founding, its origins, and the role of its Founder.
 
 [Read Founder and Origins](./FOUNDER-AND-ORIGINS.md)
 
+## Complaints and Appeals
+
+For complaints or appeals concerning SOLAV's activities, governance, or procedures, contact:
+
+**solav.complaints@tuta.io**
+
+Please include a concise description of the concern and only the information reasonably necessary for initial assessment. Do not send passwords, authentication or recovery codes, private keys, or unnecessary highly sensitive personal information. Email should not be assumed to provide end-to-end encryption in every configuration.
+
+If a complaint concerns the Founder, please identify this in the initial message and request an alternative non-conflicted handling arrangement. The Founder will not assess or decide the merits of a complaint concerning the Founder. No standing independent panel or guaranteed response deadline is currently claimed.
+
+This address is for complaints and appeals; confidential conflict-of-interest disclosures and security-incident reports are handled under their separate procedures.
+
 ## Participation
 
 SOLAV welcomes constructive scholarly engagement, collaboration, and thoughtful contributions through the channels established for its activities. Public consultations are announced when they are formally opened; no public review of the Founding Charter is currently open.
