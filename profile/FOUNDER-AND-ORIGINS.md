@@ -34,7 +34,7 @@ This work included:
 
 The Founding Charter (SOLAV-001), Version 1.0, was formally adopted and became effective on 11 December 2026 following public review and founding-team consultation. The public review was closed with no comments submitted through the official issue.
 
-The Governance Framework (SOLAV-002), Version 1.0, has completed substantive review and received section-level approval. Its formal initial adoption remains pending completion and documentation of the written affirmative assent required by Section 15.6(E). It is therefore not described here as a formally adopted or effective framework.
+The Governance Framework (SOLAV-002), Version 1.0, was formally adopted and became effective on 11 December 2026 following founding-team consultation and consensus. The Phase I adoption decision was issued by the Founder & Initial Initiative Coordinator after confirming that the founding-team consensus had been reached.
 
 SOLAV's initial development has also involved a voluntary founding team contributing across administrative and operational coordination, scholarly standards, research coordination, and digital infrastructure.
 
