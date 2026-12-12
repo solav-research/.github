@@ -45,6 +45,12 @@ This address is for complaints and appeals; confidential conflict-of-interest di
 
 SOLAV welcomes constructive scholarly engagement, collaboration, and thoughtful contributions through the channels established for its activities. Public consultations are announced when they are formally opened; no public review of the Founding Charter is currently open.
 
+## Visual Identity
+
+The initiative's visual identity assets are available in the public repository.
+
+**[Explore the SOLAV Visual Identity Repository](https://github.com/solav-research/visual-identity)**
+
 ## Governance & Documentation
 
 Our foundational documents, governance framework, and developing policies are maintained publicly.
