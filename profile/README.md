@@ -1,6 +1,7 @@
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/solav-research/visual-identity/main/svg/solav-lockup-horizontal.svg" alt="SOLAV Research & Publishing Initiative" width="560" />
+  <img src="https://raw.githubusercontent.com/solav-research/visual-identity/main/svg/solav-lockup-horizontal.svg#gh-light-mode-only" alt="SOLAV Research & Publishing Initiative" width="560" />
+  <img src="https://raw.githubusercontent.com/solav-research/visual-identity/main/svg/dark-mode/solav-lockup-horizontal.svg#gh-dark-mode-only" alt="SOLAV Research & Publishing Initiative" width="560" />
 </p>
 
 # SOLAV Research & Publishing Initiative
