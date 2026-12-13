@@ -44,7 +44,7 @@ Please include a concise description of the concern and only the information rea
 
 Complaints concerning the Founder must not be sent to the public complaints mailbox with details or identifying information. They should be submitted privately to a non-conflicted founding coordinator through an existing direct private contact route. Where no such route is available, the public complaints address may be used only to request instructions for a private submission route, without disclosing the complaint's substance or identifying details. The Founder will not assess or decide the merits of a complaint concerning the Founder. No standing independent panel or guaranteed response deadline is currently claimed.
 
-This address is for complaints and appeals; confidential conflict-of-interest disclosures and security-incident reports are handled under their separate procedures.
+This address is for complaints and appeals only. Conflict-of-interest disclosures concerning the Founder must use the private route described above. A dedicated public security-incident reporting channel has not yet been established. Do not send technical incident details, exploit evidence, credentials, tokens, or other sensitive material to the complaints mailbox; it may be used only to request instructions for a private reporting route, without disclosing incident details or identifying information.
 
 ## Participation
 
