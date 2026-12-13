@@ -40,11 +40,11 @@ For complaints or appeals concerning SOLAV's activities, governance, or procedur
 
 **solav.complaints@tuta.io**
 
-Please include a concise description of the concern and only the information reasonably necessary for initial assessment. Do not send passwords, authentication or recovery codes, private keys, or unnecessary highly sensitive personal information. Email should not be assumed to provide end-to-end encryption in every configuration.
+Please provide a concise description and only the information reasonably necessary for an initial assessment. Do not send passwords, authentication or recovery codes, private keys, or unnecessary highly sensitive personal information. Email should not be assumed to provide end-to-end encryption in every configuration.
 
-Complaints concerning the Founder must not be sent to the public complaints mailbox with details or identifying information. They should be submitted privately to a non-conflicted founding coordinator through an existing direct private contact route. Where no such route is available, the public complaints address may be used only to request instructions for a private submission route, without disclosing the complaint's substance or identifying details. The Founder will not assess or decide the merits of a complaint concerning the Founder. No standing independent panel or guaranteed response deadline is currently claimed.
+Where a matter concerns the person controlling this mailbox, do not disclose its substance or identifying details through it. Use an existing private route to a non-conflicted coordinator; where no such route is available, use this address only to request instructions for a private submission route. Where impartial handling may be affected, confirm a non-conflicted route before sharing sensitive supporting material.
 
-This address is the public complaints and appeals contact and also serves as an interim intake route for conflict-of-interest disclosures that do not concern the Founder. For such disclosures, use the subject line **CONFIDENTIAL — CONFLICT OF INTEREST** and keep the initial message brief, sharing only what is necessary to request confidential handling. The Founder may receive or assess such a disclosure only where the Founder is not conflicted. Do not include unnecessary sensitive personal information, credentials, or detailed evidence in the initial email. A complaint or conflict-of-interest disclosure concerning the Founder must not be sent to this mailbox with details or identifying information; it must use the private route described above. If that route is not available to the sender, the public address may be used only to request instructions for private submission, without revealing the complaint or disclosure's substance or identifying details. A dedicated public security-incident reporting channel has not yet been established. Do not send technical incident details, exploit evidence, credentials, tokens, or other sensitive material to this mailbox; it may be used only to request instructions for a private reporting route, without disclosing incident details.
+SOLAV does not currently operate a dedicated public security-incident reporting channel. Do not send incident details, exploit evidence, credentials, tokens, or sensitive technical material to this mailbox; it may be used only to request private reporting instructions. The mailbox is an intake contact, not a case-management system or standing independent review panel, and no guaranteed response deadline is established.
 
 ## Participation
 
@@ -63,6 +63,12 @@ Our foundational documents, governance framework, and developing policies are ma
 **[Explore the Governance Repository](https://github.com/solav-research/governance)**
 
 **[View the Document Register](https://github.com/solav-research/governance/blob/main/DOCUMENT-REGISTER.md)**
+
+## Privacy and Data Stewardship
+
+Our privacy principles are set out in **[SOLAV-010 — Privacy and Data Stewardship Policy](https://github.com/solav-research/governance/blob/main/policies/SOLAV-010-PRIVACY-AND-DATA-STEWARDSHIP-POLICY.md)**.
+
+SOLAV's public organization profile and repositories are hosted on GitHub. GitHub independently operates the platform and publishes its own [Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) and [Cookie information](https://docs.github.com/en/site-policy/privacy-policies/github-cookies). Platform-level cookies, technical logs, account information, and related processing are managed by GitHub under its own policies; SOLAV does not control those platform-level operations.
 
 ## Our Guiding Principles
 
