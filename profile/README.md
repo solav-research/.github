@@ -19,32 +19,10 @@ SOLAV works to support an open, responsible, and accessible environment in which
 
 ## Areas of focus
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="./assets/bootstrap-icons/journal-check.svg" width="22" height="22" alt="" /> **Research assessment**
-
-      Independent, careful assessment of scholarly work.
-    </td>
-    <td width="50%" valign="top">
-      <img src="./assets/bootstrap-icons/book-half.svg" width="22" height="22" alt="" /> **Open scholarly communication**
-
-      Opportunities for knowledge to be shared and developed openly.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="./assets/bootstrap-icons/shield-check.svg" width="22" height="22" alt="" /> **Integrity and responsibility**
-
-      Fairness, confidentiality, transparency, and scientific integrity.
-    </td>
-    <td width="50%" valign="top">
-      <img src="./assets/bootstrap-icons/people.svg" width="22" height="22" alt="" /> **Accessibility and participation**
-
-      Respectful scholarly engagement without unnecessary institutional or financial barriers.
-    </td>
-  </tr>
-</table>
+- ![Research assessment](./assets/bootstrap-icons/journal-check.svg) **Research assessment** — Independent, careful assessment of scholarly work.
+- ![Open scholarly communication](./assets/bootstrap-icons/book-half.svg) **Open scholarly communication** — Opportunities for knowledge to be shared and developed openly.
+- ![Integrity and responsibility](./assets/bootstrap-icons/shield-check.svg) **Integrity and responsibility** — Fairness, confidentiality, transparency, and scientific integrity.
+- ![Accessibility and participation](./assets/bootstrap-icons/people.svg) **Accessibility and participation** — Respectful scholarly engagement without unnecessary institutional or financial barriers.
 
 ## How our research model is defined
 
