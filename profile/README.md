@@ -46,9 +46,23 @@ This Framework establishes SOLAV's independent research assessment model, separa
 
 **[Read SOLAV-003 — Open Research and Scholarly Communication Framework](https://github.com/solav-research/governance/blob/main/foundational/SOLAV-003-OPEN-RESEARCH-AND-SCHOLARLY-COMMUNICATION-FRAMEWORK.md)**
 
-<sub>Version 1.0 · APPROVED / ADOPTED · Effective 15 December 2026</sub>
+<sub>Version 1.1 · APPROVED / ADOPTED · Original adoption 15 December 2026 · Amendment effective 16 December 2026</sub>
 
-Its adoption does not by itself mean that submission services or reviewer capacity are operational.
+The Framework defines SOLAV's independent research assessment model and optional public release through SOLAV itself. Its amendment clarifies that SOLAV is not a referral, brokerage, representation, or publication-placement service and does not transmit or recommend authors' work to external organizations.
+
+## Research Submission and Assessment
+
+### SOLAV-004 — Research Submission and Assessment Policy
+
+The Policy defines submission eligibility, operational readiness, official opening announcements, assessment stages, author responses, outcomes, and withdrawal.
+
+**[Read SOLAV-004 — Research Submission and Assessment Policy](https://github.com/solav-research/governance/blob/main/policies/SOLAV-004-RESEARCH-SUBMISSION-AND-ASSESSMENT-POLICY.md)**
+
+<sub>Version 1.0 · APPROVED / ADOPTED · Effective 16 December 2026</sub>
+
+**Submissions are not currently open.** Adoption of the Policy does not open intake. SOLAV will accept formal submissions only during a currently effective official call, after the relevant scope, reviewer availability, submission channel, privacy safeguards, and other operational requirements have been verified.
+
+SOLAV assesses research and may separately publish selected work through SOLAV itself. It does not refer, recommend, submit, broker, or negotiate with external publishers or other organizations on an author's behalf.
 
 ## Founder and Origins
 
@@ -110,7 +124,7 @@ SOLAV remains in its initial establishment and documentation phase.
 
 The Founding Charter (SOLAV-001), Version 1.0, and Governance Framework (SOLAV-002), Version 1.0, were adopted and became effective on 11 December 2026.
 
-The Open Research and Scholarly Communication Framework (SOLAV-003), Version 1.0, was unanimously approved by the founding coordinators and formally adopted on 15 December 2026. It establishes the principles and intended model for SOLAV's independent research assessment and optional public research release. Its adoption does not mean that a submission service or reviewer network is already operational.
+The Open Research and Scholarly Communication Framework (SOLAV-003), Version 1.1, retains its original adoption date of 15 December 2026 and was amended on 16 December 2026 to clarify SOLAV's assessment-only and in-house publication role. The Research Submission and Assessment Policy (SOLAV-004), Version 1.0, was adopted on 16 December 2026. No submission window is currently open; the policy does not activate intake or imply that submission infrastructure or reviewer capacity is operational.
 
 Supporting policies, procedures, and digital infrastructure will continue to develop in proportion to the initiative's actual needs and verified operational capacity.
 
