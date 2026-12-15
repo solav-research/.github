@@ -40,11 +40,11 @@ The Governance Framework establishes SOLAV's governance principles, responsibili
 
 ## Open Research and Scholarly Communication
 
-### SOLAV-004 — Open Research and Scholarly Communication Framework
+### SOLAV-003 — Open Research and Scholarly Communication Framework
 
 This Framework establishes SOLAV's independent research assessment model, separates private assessment from optional public research release, protects voluntary reviewer participation and confidentiality, recognizes responsible use of AI and research-support tools, and defines capacity-based limits.
 
-**[Read SOLAV-004 — Open Research and Scholarly Communication Framework](https://github.com/solav-research/governance/blob/main/foundational/SOLAV-004-OPEN-RESEARCH-AND-SCHOLARLY-COMMUNICATION-FRAMEWORK.md)**
+**[Read SOLAV-003 — Open Research and Scholarly Communication Framework](https://github.com/solav-research/governance/blob/main/foundational/SOLAV-003-OPEN-RESEARCH-AND-SCHOLARLY-COMMUNICATION-FRAMEWORK.md)**
 
 <sub>Version 1.0 · APPROVED / ADOPTED · Effective 15 December 2026</sub>
 
@@ -110,7 +110,7 @@ SOLAV remains in its initial establishment and documentation phase.
 
 The Founding Charter (SOLAV-001), Version 1.0, and Governance Framework (SOLAV-002), Version 1.0, were adopted and became effective on 11 December 2026.
 
-The Open Research and Scholarly Communication Framework (SOLAV-004), Version 1.0, was unanimously approved by the founding coordinators and formally adopted on 15 December 2026. It establishes the principles and intended model for SOLAV's independent research assessment and optional public research release. Its adoption does not mean that a submission service or reviewer network is already operational.
+The Open Research and Scholarly Communication Framework (SOLAV-003), Version 1.0, was unanimously approved by the founding coordinators and formally adopted on 15 December 2026. It establishes the principles and intended model for SOLAV's independent research assessment and optional public research release. Its adoption does not mean that a submission service or reviewer network is already operational.
 
 Supporting policies, procedures, and digital infrastructure will continue to develop in proportion to the initiative's actual needs and verified operational capacity.
 
