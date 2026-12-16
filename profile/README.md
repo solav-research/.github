@@ -41,11 +41,11 @@ SOLAV does not act as an agent, broker, referral service, or intermediary for ex
 
 <p>
   <strong>✓ Foundational framework adopted</strong> &nbsp;·&nbsp;
-  <strong>✓ Submission and editorial policies adopted</strong> &nbsp;·&nbsp;
+  <strong>✓ Submission, editorial and integrity policies adopted</strong> &nbsp;·&nbsp;
   <strong>○ Submissions closed</strong>
 </p>
 
-SOLAV remains in its establishment and documentation phase. Its Founding Charter and Governance Framework were adopted on 11 December 2026. The Open Research and Scholarly Communication Framework (SOLAV-003), Version 1.1, was originally adopted on 15 December 2026 and amended and re-adopted, with the amendment effective, on 16 December 2026. The Research Submission and Assessment Policy (SOLAV-004), Version 1.0, was adopted on 16 December 2026. The Editorial and Peer Review Policy (SOLAV-005), Version 1.0, was adopted and became effective on 16 December 2026.
+SOLAV remains in its establishment and documentation phase. Its Founding Charter and Governance Framework were adopted on 11 December 2026. The Open Research and Scholarly Communication Framework (SOLAV-003), Version 1.1, was originally adopted on 15 December 2026 and amended and re-adopted, with the amendment effective, on 16 December 2026. The Research Submission and Assessment Policy (SOLAV-004), Version 1.0, was adopted on 16 December 2026. The Editorial and Peer Review Policy (SOLAV-005), Version 1.0, was adopted and became effective on 16 December 2026. The Research Integrity and Publication Ethics Policy (SOLAV-006), Version 1.0, was adopted and became effective on 16 December 2026.
 
 **Submissions are not currently open.** Policy adoption does not activate intake. A formal submission window will be announced only after the scope, qualified reviewer availability, secure submission arrangements, privacy safeguards, and other operational requirements have been verified. No service or review timeline is currently promised.
 
@@ -58,6 +58,7 @@ SOLAV remains in its establishment and documentation phase. Its Founding Charter
 | [SOLAV-003 · Open Research and Scholarly Communication Framework](https://github.com/solav-research/governance/blob/main/foundational/SOLAV-003-OPEN-RESEARCH-AND-SCHOLARLY-COMMUNICATION-FRAMEWORK.md) | ✓ Adopted · v1.1 | Original adoption 15 Dec; amendment adopted and effective 16 Dec 2026 |
 | [SOLAV-004 · Research Submission and Assessment Policy](https://github.com/solav-research/governance/blob/main/policies/SOLAV-004-RESEARCH-SUBMISSION-AND-ASSESSMENT-POLICY.md) | ✓ Adopted · v1.0 | 16 Dec 2026 |
 | [SOLAV-005 · Editorial and Peer Review Policy](https://github.com/solav-research/governance/blob/main/policies/SOLAV-005-EDITORIAL-AND-PEER-REVIEW-POLICY.md) | ✓ Adopted · v1.0 | 16 Dec 2026 |
+| [SOLAV-006 · Research Integrity and Publication Ethics Policy](https://github.com/solav-research/governance/blob/main/policies/SOLAV-006-RESEARCH-INTEGRITY-AND-PUBLICATION-ETHICS-POLICY.md) | ✓ Adopted · v1.0 | 16 Dec 2026 |
 | [SOLAV-010 · Privacy and Data Stewardship Policy](https://github.com/solav-research/governance/blob/main/policies/SOLAV-010-PRIVACY-AND-DATA-STEWARDSHIP-POLICY.md) | ✓ Adopted · v1.0 | 14 Dec 2026 |
 
 For the complete status of public documents and planned policy areas, see the [Document Register](https://github.com/solav-research/governance/blob/main/DOCUMENT-REGISTER.md).
