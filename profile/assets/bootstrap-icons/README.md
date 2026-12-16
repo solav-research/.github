@@ -31,7 +31,7 @@ The dark mint is an interface-support colour for these small icons. It does not 
 
 ## Usage in GitHub Markdown
 
-Use both variants together so GitHub can select the appropriate file for the viewer's appearance:
+In the organization profile README (located at the profile directory), use both variants together so GitHub can select the appropriate file for the viewer's appearance:
 
 ```html
 <img src="./assets/bootstrap-icons/journal-check.svg#gh-light-mode-only" width="20" height="20" alt="" />
