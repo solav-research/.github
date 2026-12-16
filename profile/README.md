@@ -19,10 +19,10 @@ SOLAV works to support an open, responsible, and accessible environment in which
 
 ## Areas of focus
 
-- ![Research assessment](./assets/bootstrap-icons/journal-check.svg) **Research assessment** — Independent, careful assessment of scholarly work.
-- ![Open scholarly communication](./assets/bootstrap-icons/book-half.svg) **Open scholarly communication** — Opportunities for knowledge to be shared and developed openly.
-- ![Integrity and responsibility](./assets/bootstrap-icons/shield-check.svg) **Integrity and responsibility** — Fairness, confidentiality, transparency, and scientific integrity.
-- ![Accessibility and participation](./assets/bootstrap-icons/people.svg) **Accessibility and participation** — Respectful scholarly engagement without unnecessary institutional or financial barriers.
+- <img src="./assets/bootstrap-icons/journal-check.svg#gh-light-mode-only" width="20" height="20" alt="" /> <img src="./assets/bootstrap-icons/journal-check-dark.svg#gh-dark-mode-only" width="20" height="20" alt="" /> **Research assessment** — Independent, careful assessment of scholarly work.
+- <img src="./assets/bootstrap-icons/book-half.svg#gh-light-mode-only" width="20" height="20" alt="" /> <img src="./assets/bootstrap-icons/book-half-dark.svg#gh-dark-mode-only" width="20" height="20" alt="" /> **Open scholarly communication** — Opportunities for knowledge to be shared and developed openly.
+- <img src="./assets/bootstrap-icons/shield-check.svg#gh-light-mode-only" width="20" height="20" alt="" /> <img src="./assets/bootstrap-icons/shield-check-dark.svg#gh-dark-mode-only" width="20" height="20" alt="" /> **Integrity and responsibility** — Fairness, confidentiality, transparency, and scientific integrity.
+- <img src="./assets/bootstrap-icons/people.svg#gh-light-mode-only" width="20" height="20" alt="" /> <img src="./assets/bootstrap-icons/people-dark.svg#gh-dark-mode-only" width="20" height="20" alt="" /> **Accessibility and participation** — Respectful scholarly engagement without unnecessary institutional or financial barriers.
 
 ## How our research model is defined
 
