@@ -41,11 +41,11 @@ SOLAV does not act as an agent, broker, referral service, or intermediary for ex
 
 <p>
   <strong>✓ Foundational framework adopted</strong> &nbsp;·&nbsp;
-  <strong>✓ Research, editorial, integrity, authorship and rights policies adopted</strong> &nbsp;·&nbsp;
+  <strong>✓ Research, editorial, integrity, rights, community and accessibility policies adopted</strong> &nbsp;·&nbsp;
   <strong>○ Submissions closed</strong>
 </p>
 
-SOLAV remains in its establishment and documentation phase. Its Founding Charter and Governance Framework were adopted on 11 December 2026. The Open Research and Scholarly Communication Framework (SOLAV-003), Version 1.2, was originally adopted on 15 December 2026 and amended and re-adopted, with the amendment effective, on 16 December 2026. The Research Submission and Assessment Policy (SOLAV-004), Version 1.0, was adopted on 16 December 2026. The Editorial and Peer Review Policy (SOLAV-005), Version 1.1, the Research Integrity and Publication Ethics Policy (SOLAV-006), Version 1.1, the Authorship, Contributions and AI Use Policy (SOLAV-007), Version 1.1, and the Copyright, Licensing and Reuse Policy (SOLAV-008), Version 1.1, were adopted on 16 December 2026; the v1.1 updates synchronize policy cross-references and do not alter their substantive requirements. SOLAV-009, Conflicts of Interest, Funding and Transparency Policy, Version 1.0, was adopted on 16 December 2026. SOLAV-010, Privacy and Data Stewardship Policy, Version 1.1, retains its original adoption date of 14 December 2026 and includes an amendment adopted and effective on 16 December 2026 addressing confidential internal and financial records, external requests, provider limitations, and proportionate preservation and disclosure safeguards.
+SOLAV remains in its establishment and documentation phase. Its Founding Charter and Governance Framework were adopted on 11 December 2026. The Open Research and Scholarly Communication Framework (SOLAV-003), Version 1.2, was originally adopted on 15 December 2026 and amended and re-adopted, with the amendment effective, on 16 December 2026. The Research Submission and Assessment Policy (SOLAV-004), Version 1.0, was adopted on 16 December 2026. The Editorial and Peer Review Policy (SOLAV-005), Version 1.1, the Research Integrity and Publication Ethics Policy (SOLAV-006), Version 1.1, the Authorship, Contributions and AI Use Policy (SOLAV-007), Version 1.1, and the Copyright, Licensing and Reuse Policy (SOLAV-008), Version 1.1, were adopted on 16 December 2026; the v1.1 updates synchronize policy cross-references and do not alter their substantive requirements. SOLAV-009, Conflicts of Interest, Funding and Transparency Policy, Version 1.0, was adopted on 16 December 2026. SOLAV-010, Privacy and Data Stewardship Policy, Version 1.1, retains its original adoption date of 14 December 2026 and includes an amendment adopted and effective on 16 December 2026 addressing confidential internal and financial records, external requests, provider limitations, and proportionate preservation and disclosure safeguards. SOLAV-011, Complaints, Appeals, Corrections and Retractions Policy, Version 1.1, and SOLAV-012, Community Guidelines and Accessibility Policy, Version 1.0, were adopted and became effective on 17 December 2026. SOLAV-011's v1.1 update aligns its cross-reference with SOLAV-012; it does not change the policy's procedures.
 
 **Submissions are not currently open.** Policy adoption does not activate intake. A formal submission window will be announced only after the scope, qualified reviewer availability, secure submission arrangements, privacy safeguards, and other operational requirements have been verified. No service or review timeline is currently promised.
 
@@ -63,6 +63,8 @@ SOLAV remains in its establishment and documentation phase. Its Founding Charter
 | [SOLAV-008 · Copyright, Licensing and Reuse Policy](https://github.com/solav-research/governance/blob/main/policies/SOLAV-008-COPYRIGHT-LICENSING-AND-REUSE-POLICY.md) | ✓ Adopted · v1.1 | 16 Dec 2026 |
 | [SOLAV-009 · Conflicts of Interest, Funding and Transparency Policy](https://github.com/solav-research/governance/blob/main/policies/SOLAV-009-CONFLICTS-OF-INTEREST-FUNDING-AND-TRANSPARENCY-POLICY.md) | ✓ Adopted · v1.0 | 16 Dec 2026 |
 | [SOLAV-010 · Privacy and Data Stewardship Policy](https://github.com/solav-research/governance/blob/main/policies/SOLAV-010-PRIVACY-AND-DATA-STEWARDSHIP-POLICY.md) | ✓ Adopted · v1.1 | Original adoption 14 Dec; amendment 16 Dec 2026 |
+| [SOLAV-011 · Complaints, Appeals, Corrections and Retractions Policy](https://github.com/solav-research/governance/blob/main/policies/SOLAV-011-COMPLAINTS-APPEALS-CORRECTIONS-AND-RETRACTIONS-POLICY.md) | ✓ Adopted · v1.1 | 17 Dec 2026 |
+| [SOLAV-012 · Community Guidelines and Accessibility Policy](https://github.com/solav-research/governance/blob/main/policies/SOLAV-012-COMMUNITY-GUIDELINES-AND-ACCESSIBILITY-POLICY.md) | ✓ Adopted · v1.0 | 17 Dec 2026 |
 
 For the complete status of public documents and planned policy areas, see the [Document Register](https://github.com/solav-research/governance/blob/main/DOCUMENT-REGISTER.md).
 
@@ -74,7 +76,7 @@ For the complete status of public documents and planned policy areas, see the [D
 
 ## Complaints and appeals
 
-For complaints or appeals concerning SOLAV's activities, governance, or procedures, contact **solav.complaints@tuta.io**.
+The adopted [SOLAV-011 — Complaints, Appeals, Corrections and Retractions Policy](https://github.com/solav-research/governance/blob/main/policies/SOLAV-011-COMPLAINTS-APPEALS-CORRECTIONS-AND-RETRACTIONS-POLICY.md) governs complaints and appeals concerning SOLAV and requests to correct or retract work released through the initiative. For complaints, appeals, or scholarly-record concerns, contact **solav.complaints@tuta.io**.
 
 <details>
   <summary>Contact guidance and safeguards</summary>
@@ -85,6 +87,10 @@ For complaints or appeals concerning SOLAV's activities, governance, or procedur
 
   SOLAV does not currently operate a dedicated public security-incident reporting channel. Do not send incident details, exploit evidence, credentials, tokens, or sensitive technical material to this mailbox; it may be used only to request private reporting instructions. The mailbox is an intake contact, not a case-management system or standing independent review panel, and no guaranteed response deadline is established.
 </details>
+
+## Community conduct and accessibility
+
+The adopted [SOLAV-012 — Community Guidelines and Accessibility Policy](https://github.com/solav-research/governance/blob/main/policies/SOLAV-012-COMMUNITY-GUIDELINES-AND-ACCESSIBILITY-POLICY.md) sets standards for respectful participation, protects reasoned scholarly disagreement, and guides inclusive participation and accessible communication and documents.
 
 ## Privacy
 
